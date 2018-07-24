@@ -1,1 +1,1 @@
-Welcome to the hiq wiki!
+Welcome to the HiQ wiki!
