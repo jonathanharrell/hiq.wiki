@@ -2,4 +2,5 @@
 * Responsive height query for fluid typography?
 * :focus-within styles separate from :focus styles
 * Wider range of grays
+* Make grays semantic
 * Fix problem with box shadows vs. focus styles
