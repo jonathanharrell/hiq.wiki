@@ -6,6 +6,5 @@
 * Fix problem with box shadows vs. focus styles
 * Move to css files
 * Target some variables to remove
-* Remove ms browser prefixes (drop IE support)
 * ✅ Remove utilities
 * Update docs
