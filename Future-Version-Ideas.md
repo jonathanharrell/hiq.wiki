@@ -10,6 +10,7 @@
 * Docs - add override custom properties
 * Confirm inclusion of all HTML elements
 * Update theme builder
+* Release notes
 
 ## Version 4
 * Responsive height query for fluid typography?
