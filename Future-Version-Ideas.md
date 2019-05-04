@@ -6,7 +6,8 @@
 * ✅ Move to css files
 * ✅ Target some variables to remove
 * ✅ Remove utilities
-* Update docs - no IE support
+* ✅ Update docs - no IE support
+* Confirm inclusion of all HTML elements
 * Update theme builder
 
 ## Version 4
