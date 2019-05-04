@@ -7,6 +7,8 @@
 * ✅ Target some variables to remove
 * ✅ Remove utilities
 * ✅ Update docs - no IE support
+* Fluid heading sizes
+* Docs - dark mode example
 * Docs - add override custom properties
 * Confirm inclusion of all HTML elements
 * Update theme builder
