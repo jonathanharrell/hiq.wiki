@@ -7,6 +7,7 @@
 * ✅ Target some variables to remove
 * ✅ Remove utilities
 * ✅ Update docs - no IE support
+* Docs - add override custom properties
 * Confirm inclusion of all HTML elements
 * Update theme builder
 
