@@ -17,6 +17,7 @@
 * Confirm inclusion of all HTML elements
 * :focus-visible styles separate from :focus styles (pending browser support)
 * Better color input styling?
+* Visited link color variable
 
 ## 5.0.0
 * Color functions (pending browser support)
