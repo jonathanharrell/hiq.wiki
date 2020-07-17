@@ -1,5 +1,6 @@
 ## 4.0.0
 * Fluid heading sizes
+* Fix progress meters
 * Responsive height query for fluid typography?
 * Confirm inclusion of all HTML elements
 * Better color input styling?
