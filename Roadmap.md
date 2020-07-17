@@ -11,3 +11,4 @@
 ## 5.0.0
 * :focus-visible styles separate from :focus styles (pending browser support)
 * Color functions (pending browser support)
+* Font sizing with clamp() (pending browser support)
