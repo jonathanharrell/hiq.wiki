@@ -1,5 +1,4 @@
 ## 4.0.0
-* Fluid heading sizes
 * Confirm inclusion of all HTML elements
 * Logical properties
 
