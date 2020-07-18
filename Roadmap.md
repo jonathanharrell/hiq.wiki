@@ -2,7 +2,7 @@
 * Confirm inclusion of all HTML elements
 * Logical properties
 
-## 5.0.0
-* :focus-visible styles separate from :focus styles (pending browser support)
-* Color functions (pending browser support)
-* Font sizing with clamp() (pending browser support)
+## Pending Browser Support
+* :focus-visible styles separate from :focus styles
+* Color functions
+* Font sizing with clamp()
