@@ -1,5 +1,4 @@
 ## 4.0.0
-* Fix progress meters ✅
 * Fluid heading sizes
 * system-ui font stack
 * Responsive height query for fluid typography?
