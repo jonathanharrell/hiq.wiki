@@ -1,9 +1,12 @@
+## 3.1.0
+* system-ui font stack
+* Better color input styling?
+
 ## 4.0.0
 * Fluid heading sizes
-* system-ui font stack
 * Responsive height query for fluid typography?
 * Confirm inclusion of all HTML elements
-* Better color input styling?
+
 * Visited link color variable
 * Logical properties
 
