@@ -6,7 +6,6 @@
 * Fluid heading sizes
 * Responsive height query for fluid typography?
 * Confirm inclusion of all HTML elements
-
 * Visited link color variable
 * Logical properties
 
