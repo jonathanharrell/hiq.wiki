@@ -1,6 +1,5 @@
 ## 4.0.0
 * Fluid heading sizes
-* Responsive height query for fluid typography?
 * Confirm inclusion of all HTML elements
 * Logical properties
 
