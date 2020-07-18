@@ -1,6 +1,8 @@
 ## 4.0.0
 * Confirm inclusion of all HTML elements
-* Logical properties
+
+## 5.0.0
+* Logical properties (pending wider browser support)
 
 ## Pending Browser Support
 * Additional logical properties
