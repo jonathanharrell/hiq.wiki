@@ -6,3 +6,4 @@
 * Color scheme support (+ use of canvas color variables)
 * Cascade layers
 * Simpler custom properties
+* Automatic dark mode support
